@@ -28,7 +28,7 @@ namespace CitOmni\HelloAi\Boot;
  * - Ship placeholders, never real API keys. Keys and app-specific profiles belong in the host
  *   app's cfg.
  */
-final class Registry {
+class Registry {
 
 	/** Services for HTTP and CLI. */
 	public const array MAP_COMMON = [
